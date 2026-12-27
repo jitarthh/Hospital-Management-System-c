@@ -22,4 +22,4 @@ A console-based hospital management system written in C.
 - Uses `conio.h` functions (`clrscr`, `getch`), so it will not compile as-is on most modern Linux/macOS compilers.
 
 ## License
-MIT (or whichever license you chose)
+MIT License
